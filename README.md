@@ -135,9 +135,6 @@ export const projects = [
 ];
 ```
 
-📖 **Full Guide**: See [HOW-TO-UPDATE.md](HOW-TO-UPDATE.md)
-
----
 
 ## 📂 Project Structure
 
@@ -250,7 +247,6 @@ This project is open source and available under the [MIT License](LICENSE).
 Junior Data Analyst | Full-Stack Developer
 
 - 📧 Email: pravinraj1025@gmail.com
-- 📱 Phone: +91 8946025210
 - 💼 LinkedIn: [pravin-raj-s](https://www.linkedin.com/in/pravin-raj-s-75098727a)
 - 🐙 GitHub: [Pravin-0707](https://github.com/Pravin-0707)
 - 📍 Location: Coimbatore, India
