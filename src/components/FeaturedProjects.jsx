@@ -9,7 +9,7 @@ const FeaturedProjects = () => {
     <section id="projects" className="min-h-screen py-20 px-6 relative">
       <div className="absolute inset-0 bg-gradient-to-b from-[#0a0118] via-purple-900/10 to-[#0a0118]" />
       
-      <div className="max-w-7xl mx-auto relative z-10">
+      <div className="container max-w-screen-2xl mx-auto relative z-10">
         <motion.div
           variants={fadeIn('up', 0)}
           initial="hidden"

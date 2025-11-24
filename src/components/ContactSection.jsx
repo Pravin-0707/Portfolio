@@ -23,7 +23,7 @@ const ContactSection = () => {
         initial="hidden"
         whileInView="show"
         viewport={{ once: true }}
-        className="max-w-4xl mx-auto text-center relative z-10"
+        className="container max-w-screen-xl mx-auto text-center relative z-10"
       >
         <motion.h2
           className="text-5xl md:text-7xl font-bold mb-6 bg-gradient-to-r from-purple-400 to-purple-600 bg-clip-text text-transparent"

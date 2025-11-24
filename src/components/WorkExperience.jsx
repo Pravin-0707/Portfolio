@@ -22,7 +22,7 @@ const WorkExperience = () => {
         initial="hidden"
         whileInView="show"
         viewport={{ once: true }}
-        className="max-w-7xl mx-auto relative z-10"
+        className="container max-w-screen-2xl mx-auto relative z-10"
       >
         <motion.div
           variants={fadeIn('up', 0)}
