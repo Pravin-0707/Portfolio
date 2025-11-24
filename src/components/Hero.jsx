@@ -97,79 +97,73 @@ const Hero = () => {
           </motion.div>
         </motion.div>
 
-        {/* 3D Robot Head Animation */}
+        {/* Developer Avatar with Hoodie */}
         <motion.div
           variants={floatAnimation}
           animate="animate"
           className="relative"
         >
           <motion.div
-            initial={{ scale: 0, opacity: 0, rotateY: -180 }}
-            animate={{ scale: 1, opacity: 1, rotateY: 0 }}
+            initial={{ scale: 0, opacity: 0 }}
+            animate={{ scale: 1, opacity: 1 }}
             transition={{ duration: 1, delay: 0.4 }}
             className="relative w-64 h-64 md:w-80 md:h-80 mx-auto"
-            style={{ perspective: '1000px' }}
           >
+            {/* Glow Effect */}
             <div className="absolute inset-0 bg-gradient-to-r from-purple-500 to-purple-700 blur-3xl opacity-40 animate-pulse" />
             
+            {/* Avatar Container */}
             <motion.div
               className="relative w-full h-full"
               animate={{
-                rotateY: [0, 10, -10, 0],
-                rotateX: [0, 5, -5, 0],
+                rotateY: [0, 5, -5, 0],
               }}
               transition={{
-                duration: 6,
+                duration: 8,
                 repeat: Infinity,
                 ease: 'easeInOut',
               }}
-              style={{ transformStyle: 'preserve-3d' }}
             >
-              <div className="relative w-full h-full bg-gradient-to-br from-purple-600 via-purple-700 to-purple-900 rounded-3xl shadow-2xl shadow-purple-500/50">
-                <div className="absolute top-1/3 left-1/2 -translate-x-1/2 flex gap-8">
+              {/* Hoodie */}
+              <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-48 md:w-60 h-32 md:h-40 bg-gradient-to-b from-purple-800 to-purple-900 rounded-t-[100px] shadow-2xl">
+                {/* Hoodie Strings */}
+                <div className="absolute top-8 left-1/2 -translate-x-1/2 flex gap-4">
+                  <div className="w-1 h-12 bg-purple-600 rounded-full" />
+                  <div className="w-1 h-12 bg-purple-600 rounded-full" />
+                </div>
+              </div>
+
+              {/* Head */}
+              <div className="absolute top-8 left-1/2 -translate-x-1/2 w-32 md:w-40 h-40 md:h-48 bg-gradient-to-b from-purple-300 to-purple-400 rounded-[100px] shadow-xl">
+                {/* Hair */}
+                <div className="absolute -top-4 left-1/2 -translate-x-1/2 w-36 md:w-44 h-20 bg-gradient-to-b from-purple-900 to-purple-800 rounded-t-full" />
+                
+                {/* Eyes */}
+                <div className="absolute top-16 md:top-20 left-1/2 -translate-x-1/2 flex gap-6 md:gap-8">
                   <motion.div
-                    className="w-12 h-12 md:w-16 md:h-16 bg-cyan-400 rounded-full shadow-lg shadow-cyan-400/50"
-                    animate={{
-                      boxShadow: [
-                        '0 0 20px rgba(34, 211, 238, 0.5)',
-                        '0 0 40px rgba(34, 211, 238, 0.8)',
-                        '0 0 20px rgba(34, 211, 238, 0.5)',
-                      ],
-                    }}
-                    transition={{ duration: 2, repeat: Infinity }}
+                    className="w-3 h-3 md:w-4 md:h-4 bg-purple-900 rounded-full"
+                    animate={{ scaleY: [1, 0.1, 1] }}
+                    transition={{ duration: 3, repeat: Infinity, repeatDelay: 2 }}
                   />
                   <motion.div
-                    className="w-12 h-12 md:w-16 md:h-16 bg-cyan-400 rounded-full shadow-lg shadow-cyan-400/50"
-                    animate={{
-                      boxShadow: [
-                        '0 0 20px rgba(34, 211, 238, 0.5)',
-                        '0 0 40px rgba(34, 211, 238, 0.8)',
-                        '0 0 20px rgba(34, 211, 238, 0.5)',
-                      ],
-                    }}
-                    transition={{ duration: 2, repeat: Infinity }}
+                    className="w-3 h-3 md:w-4 md:h-4 bg-purple-900 rounded-full"
+                    animate={{ scaleY: [1, 0.1, 1] }}
+                    transition={{ duration: 3, repeat: Infinity, repeatDelay: 2 }}
                   />
                 </div>
 
-                <motion.div
-                  className="absolute -top-6 left-1/2 -translate-x-1/2 w-2 h-8 bg-gradient-to-t from-purple-600 to-purple-400 rounded-full"
-                  animate={{ scaleY: [1, 1.2, 1] }}
-                  transition={{ duration: 2, repeat: Infinity }}
-                >
-                  <div className="absolute -top-2 left-1/2 -translate-x-1/2 w-4 h-4 bg-purple-400 rounded-full shadow-lg shadow-purple-400/50" />
-                </motion.div>
-
-                <motion.div
-                  className="absolute bottom-1/3 left-1/2 -translate-x-1/2 w-24 md:w-32 h-3 bg-purple-900 rounded-full overflow-hidden"
-                  animate={{ scaleX: [1, 1.1, 1] }}
-                  transition={{ duration: 3, repeat: Infinity }}
-                >
-                  <div className="w-full h-full bg-gradient-to-r from-cyan-500 via-purple-500 to-cyan-500 opacity-50" />
-                </motion.div>
-
-                <div className="absolute top-1/2 -left-4 w-8 h-16 bg-purple-800 rounded-l-lg" />
-                <div className="absolute top-1/2 -right-4 w-8 h-16 bg-purple-800 rounded-r-lg" />
+                {/* Smile */}
+                <div className="absolute top-24 md:top-28 left-1/2 -translate-x-1/2 w-8 md:w-10 h-2 border-b-2 border-purple-900 rounded-b-full" />
               </div>
+
+              {/* Laptop/Code Symbol */}
+              <motion.div
+                className="absolute bottom-4 left-1/2 -translate-x-1/2 w-16 md:w-20 h-12 md:h-14 bg-purple-700/50 backdrop-blur-sm rounded-lg border border-purple-500/30 flex items-center justify-center"
+                animate={{ y: [0, -5, 0] }}
+                transition={{ duration: 2, repeat: Infinity }}
+              >
+                <div className="text-cyan-400 text-xs md:text-sm font-mono">&lt;/&gt;</div>
+              </motion.div>
             </motion.div>
           </motion.div>
         </motion.div>
